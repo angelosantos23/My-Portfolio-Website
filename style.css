@@ -1,0 +1,25 @@
+/* This is a wrapper to align a text and to manipulate a width */
+#wrapper{
+   text-align: center;
+   background-color:#6D94C5;
+   margin: 0 auto;
+   width: 70%;
+}
+/* This is Heading 1 to add a color */
+h1{
+    color: #E9B3FB;
+}
+/* This is Heading 2 */
+h2{
+    color:#E45A92;
+}
+/* This is the Body, to change a color */
+body{
+    background-color: #E8DFCA;
+}
+p{
+    margin: auto;
+}
+h3{
+    margin: 0%;
+}
